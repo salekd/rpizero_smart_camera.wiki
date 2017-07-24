@@ -62,6 +62,12 @@ Configurations can be changed on the fly using the web control on port 8080.
 ***
 ### Run when Raspberry Pi boots
 
+Add the following line to `/etc/rc.local` and reboot.
+
+```
+motion -c .motion/motion.conf &
+```
+
 The log messages can be monitored like this.
 
 ```
