@@ -51,5 +51,6 @@ Run Motion with your configuration file.
 motion -c .motion/motion.conf
 ```
 
-Video stream is available on port 8081.
+Video stream is available on port 8081, e.g. http://192.168.2.15:8081/
+
 Configurations can be changed on the fly using the web control on port 8080.
