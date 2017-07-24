@@ -57,18 +57,14 @@ Video stream is available on port 8081, e.g. http://192.168.2.15:8081/
 
 Configurations can be changed on the fly using the web control on port 8080.
 
+Images with the motion detected will be saved in the `/home/pi/motion` directory.
+
 
 
 ***
 ### Run when Raspberry Pi boots
 
-Add the following line into `/etc/modules`
-
-```
-bcm2835-v4l2
-```
-
-Add the following line into `/etc/rc.local` and reboot.
+In order to run Motion automatically after the Raspberry Pi starts add the following line into `/etc/rc.local` and reboot.
 
 ```
 motion -c .motion/motion.conf &
