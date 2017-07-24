@@ -39,6 +39,8 @@ and make the following changes:
 * Set event_gap to '10'
 * Set output_pictures to 'center'
 * Set text_changes to 'on'
+* A command can be executed when a new image is saved. This can be used to upload images to Amazon S3 by setting
+`on_picture_save /home/pi/rpizero_smart_camera/upload_file.py`
 
 
 
@@ -54,3 +56,20 @@ motion -c .motion/motion.conf
 Video stream is available on port 8081, e.g. http://192.168.2.15:8081/
 
 Configurations can be changed on the fly using the web control on port 8080.
+
+
+
+***
+### Run when Raspberry Pi boots
+
+The log messages can be monitored like this.
+
+```
+tail -f /var/log/syslog
+```
+
+The Motion process can be killed like this.
+
+```
+sudo kill -9 `cat /var/run/motion/motion.pid`
+```
