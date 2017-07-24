@@ -50,7 +50,7 @@ and make the following changes:
 Run Motion with your configuration file.
 
 ```
-motion -c .motion/motion.conf
+motion -c /home/pi/.motion/motion.conf
 ```
 
 Video stream is available on port 8081, e.g. http://192.168.2.15:8081/
@@ -67,7 +67,7 @@ Images with the motion detected will be saved in the `/home/pi/motion` directory
 In order to run Motion automatically after the Raspberry Pi starts add the following line into `/etc/rc.local` and reboot.
 
 ```
-motion -c .motion/motion.conf &
+motion -c /home/pi/.motion/motion.conf &
 ```
 
 The log messages can be monitored like this.
