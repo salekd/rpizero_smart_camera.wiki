@@ -62,7 +62,13 @@ Configurations can be changed on the fly using the web control on port 8080.
 ***
 ### Run when Raspberry Pi boots
 
-Add the following line to `/etc/rc.local` and reboot.
+Add the following line into `/etc/modules`
+
+```
+bcm2835-v4l2
+```
+
+Add the following line into `/etc/rc.local` and reboot.
 
 ```
 motion -c .motion/motion.conf &
@@ -74,8 +80,4 @@ The log messages can be monitored like this.
 tail -f /var/log/syslog
 ```
 
-The Motion process can be killed like this.
-
-```
-sudo kill -9 `cat /var/run/motion/motion.pid`
-```
+Type `ps aux | grep motion` to find the process id. The process can be terminated by `sudo kill -0`.
