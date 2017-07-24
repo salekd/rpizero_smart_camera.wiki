@@ -1,9 +1,7 @@
 This wiki describes how to configure AWS Services such that:
-* A lambda function is called upon upload of a new image into S3.
-* This lambda function uses Amazon Rekognition to recognise humans in the image https://aws.amazon.com/rekognition
-* If a human is recognised, an e-mail notification is sent using Amazon Simple Email Service.
-
-These instructions are a simplified version of the original work by Mark West: https://www.bouvet.no/bouvet-deler/utbrudd/smarten-up-your-pi-zero-web-camera-with-image-analysis-and-amazon-web-services-part-2
+* An **Amazon Lambda** function is called upon upload of a new image into S3.
+* This lambda function uses **Amazon Rekognition** to recognise humans in the image https://aws.amazon.com/rekognition
+* If a human is recognised, an e-mail notification is sent using **Amazon Simple Email Service**.
 
 
 
