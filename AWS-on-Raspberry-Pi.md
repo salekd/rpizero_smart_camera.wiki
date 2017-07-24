@@ -37,3 +37,10 @@ http://docs.aws.amazon.com/general/latest/gr/rande.html
 ```
 aws configure
 ```
+
+Do the same for the root user.
+
+```
+sudo -i
+aws configure
+```
