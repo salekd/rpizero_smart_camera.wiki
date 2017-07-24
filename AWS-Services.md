@@ -47,8 +47,10 @@ Create a lambda function in
 https://eu-west-1.console.aws.amazon.com/lambda/home
 
 My function is called rpizero-smart-camera-rekognition and it is defined in the following way:
-* Code can be found here:
-* Under Actions, you can Configure test event. I use the following configuration:
+* Code can be found here: https://github.com/salekd/rpizero_smart_camera/blob/master/rekognition-python.py
+* Under Actions, you can Configure test event. From Sample event template choose S3 Put and make sure the following is set correctly:
+   * Bucket name is `rpizero-smart-camera-upload`
+   * Object key corresponds to a file that exists in the S3 bucket.
 * Make sure to define a trigger for the lambda function such that it gets called after a new image is uploaded into S3. Add new trigger with the following settings:
    * Trigger type: S3
    * Bucket: rpizero-smart-camera-upload
