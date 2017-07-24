@@ -1,3 +1,9 @@
+In order to access AWS Services from Raspberry Pi, the following steps are needed:
+* Install python packages to upload images into Amazon S3.
+* Configure the AWS credentials.
+
+
+
 ***
 ### Python software development kit
 
