@@ -1,5 +1,4 @@
-
-https://eu-west-1.console.aws.amazon.com/rekognition/home
+https://aws.amazon.com/rekognition
 
 https://www.bouvet.no/bouvet-deler/utbrudd/smarten-up-your-pi-zero-web-camera-with-image-analysis-and-amazon-web-services-part-2
 
