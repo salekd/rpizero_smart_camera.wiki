@@ -9,7 +9,7 @@ The instructions to install a security camera are given in the following steps:
    * Send e-mail notification using **Amazon Simple Email Service** if a human appears in the image.
 3. Access AWS from Raspberry pi https://github.com/salekd/rpizero_smart_camera/wiki/AWS-on-Raspberry-Pi
 
-***
+![](https://github.com/salekd/rpizero_smart_camera/blob/master/camera.JPG)
 
 I got the idea of improving a Raspberry Pi security camera with the Amazon Rekognition service from Mark West. Here are the original sources:
 * https://github.com/markwest1972/smart-security-camera
