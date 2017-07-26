@@ -15,8 +15,8 @@ Initial remarks:
 ***
 ### Costs of Amazon Lambda with AWS Rekognition
 
-The lambda function with AWS Rekognition requires 128MB memory and runs for around 10s.
-* With 200*30 images per month this leads to around 60ks, i.e. $0.12.
+The lambda function with AWS Rekognition requires 128MB memory and runs for around 3s.
+* With 200*30 images per month this leads to around 18ks, i.e. $0.04.
 On top of this, we need to pay $6.00 for AWS Rekognition.
 * Assuming up to 1000 events detected by the Motion software on a busy day, this may rise to $30.00 per month!
 
