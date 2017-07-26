@@ -111,16 +111,17 @@ cp -r ../models/object_detection vendored
 Since the deployment package cannot exceed 250MB we will have to remove some unnecessary stuff.
 
 ```
-rm -r vendored/object_detection/test_images/
-rm -r vendored/object_detection/g3doc/
-rm -r vendored/tensorflow/tensorboard
+#rm -r vendored/object_detection/test_images/
+#rm -r vendored/object_detection/g3doc/
+#rm -r vendored/tensorflow/tensorboard
 ```
 
 Create a .zip file with the lambda function and the directory containing all dependencies.
 
 ```
 sudo apt-get install zip
-zip -r deployment_package.zip vendored object_detection_lambda.py --exclude \*.pyc
+#zip -r deployment_package.zip vendored object_detection_lambda.py --exclude \*.pyc
+zip -r deployment_package.zip ssd_mobilenet_v1_coco_11_06_2017/frozen_inference_graph.pb object_detection_lambda.py
 ```
 
 From the AWS Lambda console https://eu-west-1.console.aws.amazon.com/lambda/home
