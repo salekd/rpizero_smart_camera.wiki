@@ -59,7 +59,9 @@ tar -zxvf ssd_mobilenet_v1_coco_11_06_2017.tar.gz
 Start a new virtual environment.
 
 ```
-virtualenv rpizero_smart_camera_env
+sudo apt-get install python2.7
+sudo apt-get install virtualenv
+virtualenv --python=python2.7 rpizero_smart_camera_env
 source rpizero_smart_camera_env/bin/activate
 ```
 
