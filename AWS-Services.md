@@ -1,5 +1,5 @@
 This wiki describes how to configure AWS Services such that:
-* An **Amazon Lambda** function is called upon upload of a new image into S3.
+* An **Amazon Lambda** function is called upon upload of a new image into **Amazon S3**.
 * This lambda function uses **Amazon Rekognition** to recognise humans in the image https://aws.amazon.com/rekognition
 * If a human is recognised, an e-mail notification is sent using **Amazon Simple Email Service**.
 
