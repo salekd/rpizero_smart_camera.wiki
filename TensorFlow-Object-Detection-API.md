@@ -85,7 +85,7 @@ python object_detection_test.py
 ### Deployment package for Amazon Lambda
 
 This repository contains a lambda function based on the **TensorFlow Object Detection API**. It works in the following way:
-* Trigger on a new image appearing in **Amazon S3**.
+* Trigger the **Amazon Lambda** function on a new image appearing in **Amazon S3**.
 * Use a pre-trained model from **TensorFlow Object Detection API** to recognise humans in the image.
 * If a human is recognised, an e-mail notification is sent using **Amazon Simple Email Service**.
 
