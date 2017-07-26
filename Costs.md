@@ -1,4 +1,4 @@
-On a quiet day, I see around 200 events detected by the Motion software per day.
+On a quiet day, I see around 200 events detected in front of my front door by the Motion software per day.
 
 Pricing of AWS Services is approximately the following:
 * Amazon Lambda for 1M requests: $0.20
