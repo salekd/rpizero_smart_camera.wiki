@@ -25,7 +25,15 @@ Since we cannot run TensorFlow on Raspberry Pi Zero W directly, let us use the T
 ***
 ### TensorFlow Object Detection API
 
-EC2
+If you want to have this example running in AWS as a lambda function make sure to enter the commands below in a Linux environment. For example, one can launch an Amazon Ubuntu server from the **Amazon EC2** console https://eu-west-1.console.aws.amazon.com/ec2
+Select Create a new key pair and save the public key in the `~/.ssh` folder.
+Connect to the running instance using ssh.
+
+```
+ssh -i ~/.ssh/my_first_EC2_key.pem ubuntu@ec2-52-208-84-63.eu-west-1.compute.amazonaws.com
+```
+
+At the end of this exercise, do not forget to terminate the instance. From Instances click on Actions->Instance State->Terminate.
 
 Clone this repository and **TensorFlow Models**.
 
