@@ -56,3 +56,4 @@ My function is called rpizero-smart-camera-rekognition and it is defined in the 
    * Bucket: rpizero-smart-camera-upload
    * Event Type: Object Created (All)
    * Suffix: jpg
+* 128MB memory and 10s timeout.
