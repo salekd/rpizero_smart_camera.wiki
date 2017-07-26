@@ -39,7 +39,7 @@ pip install tensorflow
 pip install Pillow
 ```
 
-Download TensorFlow Object Detection API. Clone the TensorFlow Models repository
+Download **TensorFlow Object Detection API**. Clone the **TensorFlow Models** repository
 
 ```
 git clone https://github.com/tensorflow/models.git
@@ -67,6 +67,17 @@ python object_detection_test.py
 
 ***
 ### Deployment package for Amazon Lambda
+
+This repository contains a lambda function based on the **TensorFlow Object Detection API**. It works in the following way:
+* Trigger on a new image appearing in **Amazon S3**.
+* Use a pre-trained model from **TensorFlow Object Detection API** to recognise humans in the image.
+* If a human is recognised, an e-mail notification is sent using **Amazon Simple Email Service**.
+
+The instructions on how to deploy a lambda function with non-standard dependencies on AWS are inspired by this post
+https://medium.com/tooso/serving-tensorflow-predictions-with-python-and-aws-lambda-facb4ab87ddd
+
+The lambda function code is in https://github.com/salekd/rpizero_smart_camera/blob/master/object_detection_lambda.py
+The implementation is such that the pre-trained model is downloaded from **Amazon S3** by the lambda function. In principle, this step could be avoided and the model file could be part of the deployment package. However, this is not possible because of the size limitations for **Amazon Lambda** (250MB). The model itself is not large (37MB) but the dependencies take a lot of space (only TensorFlow requires around 170MB).
 
 Copy all non-standard packages into a new folder called `vendored`.
 
