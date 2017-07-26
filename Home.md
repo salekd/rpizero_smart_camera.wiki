@@ -1,14 +1,14 @@
 # Smart security camera with Raspberry Pi Zero and AWS
 
 The instructions to install a security camera are given in the following steps:
-1. Install **Motion** and get it running automatically on Raspberry Pi https://github.com/salekd/rpizero_smart_camera/wiki/Motion
-2. Configure a palette of AWS Services for the workflow described below https://github.com/salekd/rpizero_smart_camera/wiki/AWS-Services
+1. Install **Motion** and get it running automatically on Raspberry Pi. https://github.com/salekd/rpizero_smart_camera/wiki/Motion
+2. Configure a palette of AWS Services for the workflow described below. https://github.com/salekd/rpizero_smart_camera/wiki/AWS-Services
    * Store images in **Amazon S3**.
    * Trigger an **Amazon Lambda** function when a new image is uploaded, taking care of the following steps.
    * The lambda function uses **Amazon Rekognition** to identify objects in the image and
    * sends e-mail notification using **Amazon Simple Email Service** if a human appears in the image.
-3. Enable access to AWS from Raspberry pi https://github.com/salekd/rpizero_smart_camera/wiki/AWS-on-Raspberry-Pi
-4. Alternatively, **TensorFlow Object Detection API** can be used in **Amazon Lambda** (instead of Amazon Rekognition) https://github.com/salekd/rpizero_smart_camera/wiki/TensorFlow-Object-Detection-API
+3. Enable access to AWS from Raspberry pi. https://github.com/salekd/rpizero_smart_camera/wiki/AWS-on-Raspberry-Pi
+4. Alternatively, **TensorFlow Object Detection API** can be used in **Amazon Lambda**. https://github.com/salekd/rpizero_smart_camera/wiki/TensorFlow-Object-Detection-API
 
 The AWS Services are not free of charge. The costs of both alternatives (**Amazon Lambda** with **Amazon Rekognition** and **Amazon Lambda** with **TensorFlow Object Detection API**) are described in section https://github.com/salekd/rpizero_smart_camera/wiki/Costs
 
