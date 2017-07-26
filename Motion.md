@@ -40,8 +40,7 @@ and make the following changes:
 * Set event_gap to '10'
 * Set output_pictures to 'center'
 * Set text_changes to 'on'
-* A command can be executed when a new image is saved. This can be used to upload images to Amazon S3 by setting
-```on_picture_save /home/pi/rpizero_smart_camera/upload_file.py```
+* A command can be executed when a new image is saved. This can be used to upload images to Amazon S3 by setting 'on_picture_save /home/pi/rpizero_smart_camera/upload_file.py'
 
 
 
