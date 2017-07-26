@@ -26,9 +26,20 @@ source rpizero_smart_camera_env/bin/activate
 ```
 
 ```
-pip install opencv-python
+#pip install opencv-python
 pip install tensorflow
 pip install Pillow
+```
+
+Download the model
+
+```
+wget http://download.tensorflow.org/models/object_detection/ssd_mobilenet_v1_coco_11_06_2017.tar.gz
+tar -zxvf ssd_mobilenet_v1_coco_11_06_2017.tar.gz
+```
+
+```
+python object_detection_test.py
 ```
 
 ```
@@ -36,13 +47,31 @@ cp -r object_detection rpizero_smart_camera_env/lib/python2.7/site-packages/
 ```
 
 ```
-cd rpizero_smart_camera_env/lib/python2.7/site-packages/
-zip -r ~/rpizero_smart_camera_env.zip . --exclude \*.pyc
+rm -r vendored/object_detection/test_images/
+rm -r vendored/object_detection/g3doc/
+rm -r vendored/tensorflow/tensorboard
+```
+
+```
+#cd rpizero_smart_camera_env/lib/python2.7/site-packages/
+#zip -r ~/rpizero_smart_camera_env.zip . --exclude \*.pyc
 
 cp -r rpizero_smart_camera_env/lib/python2.7/site-packages/* vendored/
 zip -r deployment_package.zip vendored object_detection_lambda.py --exclude \*.pyc
 ```
 
+Upload the zip file to S3.
+Create new lambda function rpizero-smart-camera-tf
+For Code entry type choose Upload a file from Amazon S3
+
+Handler*
+object_detection_lambda.lambda_handler
+
+
+Role*
+Choose an existing role
+Existing role*
+service-role/rpizero-smart-camera-role
 
 
 
