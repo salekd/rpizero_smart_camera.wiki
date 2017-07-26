@@ -119,8 +119,9 @@ Ideally we want to have a single .zip file. However, the Amazon Lambda limit of 
 
 ```
 sudo apt-get install zip
-zip -r vendored.zip vendored --exclude \*.pyc
+chmod 644 ssd_mobilenet_v1_coco_11_06_2017/frozen_inference_graph.pb
 zip -r deployment_package.zip ssd_mobilenet_v1_coco_11_06_2017/frozen_inference_graph.pb object_detection_lambda.py
+zip -r vendored.zip vendored --exclude \*.pyc
 ```
 
 From the AWS Lambda console https://eu-west-1.console.aws.amazon.com/lambda/home
