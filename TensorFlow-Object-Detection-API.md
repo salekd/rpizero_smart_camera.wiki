@@ -49,7 +49,9 @@ and copy the `object_detection` folder to your `rpizero_smart_camera` folder.
 
 This page lists the available pre-trained models for the object detection:
 https://github.com/tensorflow/models/blob/master/object_detection/g3doc/detection_model_zoo.md
+
 The models are trained on the COCO dataset http://mscoco.org/
+
 Download the ssd_mobilenet_v1_coco model:
 
 ```
@@ -107,7 +109,7 @@ zip -r deployment_package.zip vendored object_detection_lambda.py --exclude \*.p
 ```
 
 From the AWS Lambda console https://eu-west-1.console.aws.amazon.com/lambda/home
-Create new lambda function called rpizero-smart-camera-tf with the following settings:
+create new lambda function called rpizero-smart-camera-tf with the following settings:
 * For Code entry type choose Upload a .ZIP file.
 * Handler: object_detection_lambda.lambda_handler
 * Role: Choose an existing role
