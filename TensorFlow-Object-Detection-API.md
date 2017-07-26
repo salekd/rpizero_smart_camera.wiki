@@ -73,10 +73,10 @@ This repository contains a lambda function based on the **TensorFlow Object Dete
 * Use a pre-trained model from **TensorFlow Object Detection API** to recognise humans in the image.
 * If a human is recognised, an e-mail notification is sent using **Amazon Simple Email Service**.
 
-The instructions on how to deploy a lambda function with non-standard dependencies on AWS are inspired by this post
+The instructions on how to deploy a lambda function with non-standard dependencies on AWS are inspired by this post:
 https://medium.com/tooso/serving-tensorflow-predictions-with-python-and-aws-lambda-facb4ab87ddd
 
-The lambda function code is in https://github.com/salekd/rpizero_smart_camera/blob/master/object_detection_lambda.py
+The lambda function code is in this file: https://github.com/salekd/rpizero_smart_camera/blob/master/object_detection_lambda.py
 The implementation is such that the pre-trained model is downloaded from **Amazon S3** by the lambda function. In principle, this step could be avoided and the model file could be part of the deployment package. However, this is not possible because of the size limitations for **Amazon Lambda** (250MB). The model itself is not large (37MB) but the dependencies take a lot of space (only TensorFlow requires around 170MB).
 
 Copy all non-standard packages into a new folder called `vendored`.
