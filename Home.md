@@ -19,5 +19,5 @@ I got the idea of improving a Raspberry Pi security camera with the **Amazon Rek
 * https://www.bouvet.no/bouvet-deler/utbrudd/building-a-motion-activated-security-camera-with-the-raspberry-pi-zero
 * https://www.bouvet.no/bouvet-deler/utbrudd/smarten-up-your-pi-zero-web-camera-with-image-analysis-and-amazon-web-services-part-1
 
-As for using **TensorFlow Object Detection API** https://research.googleblog.com/2017/06/supercharge-your-computer-vision-models.html
-I got inspired by this demo by Dat Tran https://medium.com/towards-data-science/building-a-real-time-object-recognition-app-with-tensorflow-and-opencv-b7a2b4ebdc32
+Read here about the release of **TensorFlow Object Detection API**  https://opensource.googleblog.com/2017/06/supercharge-your-computer-vision-models.html
+and check out this amazing demo by Dat Tran https://medium.com/towards-data-science/building-a-real-time-object-recognition-app-with-tensorflow-and-opencv-b7a2b4ebdc32
