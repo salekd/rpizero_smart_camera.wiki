@@ -123,7 +123,7 @@ cp -r ../models/object_detection vendored
 ```
 
 Create a .zip file with the lambda function and the model. Dependencies will go into a separate .zip file.
-Ideally we want to have a single .zip file. However, the Amazon Lambda limit of 250MB is too small for everything and we will have to bypass this by downloading the dependencies from S3 every time the lambda functions is trigged.
+Ideally we want to have a single .zip file. However, the Amazon Lambda limit of 250MB is too small for everything and we will have to bypass this by downloading the dependencies from S3 every time the lambda functions is trigged. Therefore, it is necessary to upload the vendored.zip file into the rpizero-smart-camera-archive S3 bucket.
 
 ```
 sudo apt-get install zip
