@@ -105,7 +105,7 @@ cp -r rpizero_smart_camera_env/lib/python2.7/site-packages/* vendored
 Add the `object_detection` package there.
 
 ```
-cp -r object_detection rpizero_smart_camera_env/lib/python2.7/site-packages/ vendored
+cp -r ../models/object_detection vendored
 ```
 
 Since the deployment package cannot exceed 250MB we will have to remove some unnecessary stuff.
@@ -119,6 +119,7 @@ rm -r vendored/tensorflow/tensorboard
 Create a .zip file with the lambda function and the directory containing all dependencies.
 
 ```
+sudo apt-get install zip
 zip -r deployment_package.zip vendored object_detection_lambda.py --exclude \*.pyc
 ```
 
