@@ -99,6 +99,7 @@ Copy all non-standard packages into a new folder called `vendored`.
 ```
 mkdir vendored
 cp -r rpizero_smart_camera_env/lib/python2.7/site-packages/* vendored
+touch vendored/google/__init__.py
 ```
 
 Add the `object_detection` package there.
