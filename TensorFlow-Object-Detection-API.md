@@ -99,10 +99,16 @@ Copy all non-standard packages into a new folder called `vendored`.
 ```
 mkdir vendored
 cp -r rpizero_smart_camera_env/lib/python2.7/site-packages/* vendored
+```
+
+Manually create __init__.py file in the google directory (see the issue in
+https://stackoverflow.com/questions/31308812/no-module-named-google-protobuf)
+
+```
 touch vendored/google/__init__.py
 ```
 
-Add the `object_detection` package there.
+Add the `object_detection` package.
 
 ```
 cp -r ../models/object_detection vendored
