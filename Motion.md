@@ -1,4 +1,4 @@
-Motion is a program that monitors the video signal from one or more cameras and is able to detect if a significant part of the picture has changed.
+**Motion** is a program that monitors the video signal from one or more cameras and is able to detect if a significant part of the picture has changed.
 * repository: https://github.com/Motion-Project/motion
 * documentation: http://htmlpreview.github.io/?https://github.com/Motion-Project/motion/blob/master/motion_guide.html
 * strategy for the motion detection: https://github.com/Motion-Project/motion/wiki/Technology
@@ -30,10 +30,11 @@ cp /etc/motion/motion.conf .motion/
 
 and make the following changes:
 * Uncomment the mmalcam_name vc.ril.camera parameter.
-* Uncomment target_dir and change it's associated value to ’/home/pi/motion’
+* Uncomment target_dir and change its associated value to ’/home/pi/motion’
 * Ensure that ffmpeg_output_movies is set to 'off'
 * Set stream_localhost to ‘off’
 * Set webcontrol_localhost to 'off’
+* Set quality to '100'
 * Set locate_motion_mode to ‘preview’
 * Set locate_motion_style to ‘box’
 * Set event_gap to '10'
