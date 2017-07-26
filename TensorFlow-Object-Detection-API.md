@@ -27,9 +27,34 @@ Since we cannot run TensorFlow on Raspberry Pi Zero W directly, let us use the T
 
 EC2
 
+Clone this repository and **TensorFlow Models**.
+
 ```
-sudo yum install git
+sudo apt-get install git
+git clone https://github.com/salekd/rpizero_smart_camera.git
+git clone https://github.com/tensorflow/models.git
 ```
+
+The **Tensorflow Object Detection API** uses Protobufs to configure model and training parameters. Before the framework can be used, the Protobuf libraries must be compiled.
+
+```
+sudo apt-get install protobuf-compiler
+protoc models/object_detection/protos/*.proto --python_out=.
+```
+
+This page lists the available pre-trained models for the object detection:
+https://github.com/tensorflow/models/blob/master/object_detection/g3doc/detection_model_zoo.md
+
+The models are trained on the COCO dataset http://mscoco.org/
+
+Download the ssd_mobilenet_v1_coco model:
+
+```
+cd rpizero_smart_camera
+wget http://download.tensorflow.org/models/object_detection/ssd_mobilenet_v1_coco_11_06_2017.tar.gz
+tar -zxvf ssd_mobilenet_v1_coco_11_06_2017.tar.gz
+```
+
 
 Start a new virtual environment.
 
@@ -44,26 +69,6 @@ Install the following packages.
 pip install --upgrade pip
 pip install tensorflow
 pip install Pillow
-```
-
-Download **TensorFlow Object Detection API**. Clone the **TensorFlow Models** repository
-
-```
-git clone https://github.com/tensorflow/models.git
-```
-
-and copy the `object_detection` folder to your `rpizero_smart_camera` folder.
-
-This page lists the available pre-trained models for the object detection:
-https://github.com/tensorflow/models/blob/master/object_detection/g3doc/detection_model_zoo.md
-
-The models are trained on the COCO dataset http://mscoco.org/
-
-Download the ssd_mobilenet_v1_coco model:
-
-```
-wget http://download.tensorflow.org/models/object_detection/ssd_mobilenet_v1_coco_11_06_2017.tar.gz
-tar -zxvf ssd_mobilenet_v1_coco_11_06_2017.tar.gz
 ```
 
 You should be able to successfully test the object detection locally.
