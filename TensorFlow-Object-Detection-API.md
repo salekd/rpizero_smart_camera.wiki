@@ -17,3 +17,32 @@ sudo pip install mock
 ```
 
 Since we cannot run TensorFlow on Raspberry Pi Zero W directly, let us use the TensorFlow Object Detection API in the cloud.
+
+
+
+```
+virtualenv rpizero_smart_camera_env
+source rpizero_smart_camera_env/bin/activate
+```
+
+```
+pip install opencv-python
+pip install tensorflow
+pip install Pillow
+```
+
+```
+cp -r object_detection rpizero_smart_camera_env/lib/python2.7/site-packages/
+```
+
+```
+cd rpizero_smart_camera_env/lib/python2.7/site-packages/
+zip -r ~/rpizero_smart_camera_env.zip . --exclude \*.pyc
+
+cp -r rpizero_smart_camera_env/lib/python2.7/site-packages/* vendored/
+zip -r deployment_package.zip vendored object_detection_lambda.py --exclude \*.pyc
+```
+
+
+
+
