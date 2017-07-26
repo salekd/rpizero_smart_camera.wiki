@@ -139,5 +139,4 @@ create new lambda function called rpizero-smart-camera-tf with the following set
 * Role: Choose an existing role
 * Existing role: service-role/rpizero-smart-camera-role
 * Add trigger for new objects appearing in the rpizero-smart-camera-upload S3 bucket. 
-
-
+* 512MB memory and 2min timeout.
