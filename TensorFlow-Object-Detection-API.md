@@ -25,7 +25,13 @@ Since we cannot run TensorFlow on Raspberry Pi Zero W directly, let us use the T
 ***
 ### TensorFlow Object Detection API
 
-From a Linux machine, start a new virtual environment.
+EC2
+
+```
+sudo yum install git
+```
+
+Start a new virtual environment.
 
 ```
 virtualenv rpizero_smart_camera_env
@@ -35,6 +41,7 @@ source rpizero_smart_camera_env/bin/activate
 Install the following packages.
 
 ```
+pip install --upgrade pip
 pip install tensorflow
 pip install Pillow
 ```
