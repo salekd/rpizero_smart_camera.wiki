@@ -22,8 +22,8 @@ Since we cannot run TensorFlow on Raspberry Pi Zero W directly, let us use the T
 
 
 
-###
-*** TensorFlow Object Detection API
+***
+### TensorFlow Object Detection API
 
 From a Linux machine, start a new virtual environment.
 
