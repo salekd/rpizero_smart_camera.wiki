@@ -16,13 +16,14 @@ Initial remarks:
 ### Costs of Amazon Lambda with AWS Rekognition
 
 The lambda function with AWS Rekognition requires 128MB memory and runs for around 10s.
-With 200*30 images per month this leads to around 60ks, i.e. $0.12.
-On top of this, we need to pay $6.00 for AWS Rekognition. Assuming up to 1000 events detected by the Motion software on a busy day, this may rise to $30.00 per month!
+* With 200*30 images per month this leads to around 60ks, i.e. $0.12.
+On top of this, we need to pay $6.00 for AWS Rekognition.
+* Assuming up to 1000 events detected by the Motion software on a busy day, this may rise to $30.00 per month!
 
 ***
 ### Costs of Amazon Lambda with TensorFlow Object Detection API
 
 The lambda function with TensorFlow Object Detection API requires 512MB memory and runs for around 30s.
-With 200*30 images per month this leads to around 180ks, i.e. $1.44.
-Assuming up to 1000 events detected by the Motion software on a busy day, this may rise to around $7.00 per month.
+* With 200*30 images per month this leads to around 180ks, i.e. $1.44.
+* Assuming up to 1000 events detected by the Motion software on a busy day, this may rise to around $7.00 per month.
 Since there are no costs associated with the image classification by TensorFlow Object Detection API, this makes it an affordable option.
