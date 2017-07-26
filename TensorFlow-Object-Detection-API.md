@@ -1,0 +1,13 @@
+### Install TensorFlow
+
+https://github.com/samjabrahams/tensorflow-on-raspberry-pi/
+
+```
+sudo apt-get install python-pip python-dev
+
+wget https://github.com/samjabrahams/tensorflow-on-raspberry-pi/releases/download/v1.1.0/tensorflow-1.1.0-cp27-none-linux_armv7l.whl
+sudo pip install tensorflow-1.1.0-cp27-none-linux_armv7l.whl
+
+sudo pip uninstall mock
+sudo pip install mock
+```
