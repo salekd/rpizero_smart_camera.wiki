@@ -1,3 +1,5 @@
+### Installing TensorFlow on Raspberry Pi
+
 TensorFlow is available for Raspberry Pi 3 Model B in the repository below.
 
 https://github.com/samjabrahams/tensorflow-on-raspberry-pi/
@@ -20,31 +22,66 @@ Since we cannot run TensorFlow on Raspberry Pi Zero W directly, let us use the T
 
 
 
+###
+*** TensorFlow Object Detection API
+
+From a Linux machine, start a new virtual environment.
+
 ```
 virtualenv rpizero_smart_camera_env
 source rpizero_smart_camera_env/bin/activate
 ```
 
+Install the following packages.
+
 ```
-#pip install opencv-python
 pip install tensorflow
 pip install Pillow
 ```
 
-Download the model
+Download TensorFlow Object Detection API. Clone the TensorFlow Models repository
+
+```
+git clone https://github.com/tensorflow/models.git
+```
+
+and copy the `object_detection` folder to your `rpizero_smart_camera` folder.
+
+This page lists the available pre-trained models for the object detection:
+https://github.com/tensorflow/models/blob/master/object_detection/g3doc/detection_model_zoo.md
+The models are trained on the COCO dataset http://mscoco.org/
+Download the ssd_mobilenet_v1_coco model:
 
 ```
 wget http://download.tensorflow.org/models/object_detection/ssd_mobilenet_v1_coco_11_06_2017.tar.gz
 tar -zxvf ssd_mobilenet_v1_coco_11_06_2017.tar.gz
 ```
 
+You should be able to successfully test the object detection locally.
+
 ```
 python object_detection_test.py
 ```
 
+
+
+***
+### Deployment package for Amazon Lambda
+
+Copy all non-standard packages into a new folder called `vendored`.
+
 ```
-cp -r object_detection rpizero_smart_camera_env/lib/python2.7/site-packages/
+mkdir vendored
+cp -r rpizero_smart_camera_env/lib/python2.7/site-packages/* vendored
 ```
+
+Add the `object_detection` package there.
+
+```
+cp -r object_detection rpizero_smart_camera_env/lib/python2.7/site-packages/ vendored
+```
+
+Since the deployment package cannot exceed 250MB we will have to remove some unnecessary stuff.
 
 ```
 rm -r vendored/object_detection/test_images/
@@ -52,26 +89,18 @@ rm -r vendored/object_detection/g3doc/
 rm -r vendored/tensorflow/tensorboard
 ```
 
-```
-#cd rpizero_smart_camera_env/lib/python2.7/site-packages/
-#zip -r ~/rpizero_smart_camera_env.zip . --exclude \*.pyc
+Create a .zip file with the lambda function and the directory containing all dependencies.
 
-cp -r rpizero_smart_camera_env/lib/python2.7/site-packages/* vendored/
+```
 zip -r deployment_package.zip vendored object_detection_lambda.py --exclude \*.pyc
 ```
 
-Upload the zip file to S3.
-Create new lambda function rpizero-smart-camera-tf
-For Code entry type choose Upload a file from Amazon S3
-
-Handler*
-object_detection_lambda.lambda_handler
-
-
-Role*
-Choose an existing role
-Existing role*
-service-role/rpizero-smart-camera-role
-
+From the AWS Lambda console https://eu-west-1.console.aws.amazon.com/lambda/home
+Create new lambda function called rpizero-smart-camera-tf with the following settings:
+* For Code entry type choose Upload a .ZIP file.
+* Handler: object_detection_lambda.lambda_handler
+* Role: Choose an existing role
+* Existing role: service-role/rpizero-smart-camera-role
+* Add trigger for new objects appearing in the rpizero-smart-camera-upload S3 bucket. 
 
 
