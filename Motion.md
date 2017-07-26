@@ -42,6 +42,8 @@ and make the following changes:
 * Set text_changes to 'on'
 * A command can be executed when a new image is saved. This can be used to upload images to Amazon S3 by setting on_picture_save to '/home/pi/rpizero_smart_camera/upload_file.py'
 
+I keep the default image resolution of 320x200 pixels.
+
 
 
 ***
