@@ -62,7 +62,7 @@ Images with the motion detected will be saved in the `/home/pi/motion` directory
 
 
 ***
-### Run when Raspberry Pi boots
+### Start when Raspberry Pi boots
 
 In order to run Motion automatically after the Raspberry Pi starts add the following line into `/etc/rc.local` and reboot.
 
