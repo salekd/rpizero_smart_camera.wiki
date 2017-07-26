@@ -93,7 +93,6 @@ The instructions on how to deploy a lambda function with non-standard dependenci
 https://medium.com/tooso/serving-tensorflow-predictions-with-python-and-aws-lambda-facb4ab87ddd
 
 The lambda function code is in this file: https://github.com/salekd/rpizero_smart_camera/blob/master/object_detection_lambda.py
-The implementation is such that the pre-trained model is downloaded from **Amazon S3** by the lambda function. In principle, this step could be avoided and the model file could be part of the deployment package. However, this is not possible because of the size limitations for **Amazon Lambda** (250MB). The model itself is not large (37MB) but the dependencies take a lot of space (only TensorFlow requires around 170MB).
 
 Copy all non-standard packages into a new folder called `vendored`.
 
@@ -108,19 +107,12 @@ Add the `object_detection` package there.
 cp -r ../models/object_detection vendored
 ```
 
-Since the deployment package cannot exceed 250MB we will have to remove some unnecessary stuff.
-
-```
-#rm -r vendored/object_detection/test_images/
-#rm -r vendored/object_detection/g3doc/
-#rm -r vendored/tensorflow/tensorboard
-```
-
-Create a .zip file with the lambda function and the directory containing all dependencies.
+Create a .zip file with the lambda function and the model. Dependencies will go into a separate .zip file.
+Ideally we want to have a single .zip file. However, the Amazon Lambda limit of 250MB is too small for everything and we will have to bypass this by downloading the dependencies from S3 every time the lambda functions is trigged.
 
 ```
 sudo apt-get install zip
-#zip -r deployment_package.zip vendored object_detection_lambda.py --exclude \*.pyc
+zip -r vendored.zip vendored --exclude \*.pyc
 zip -r deployment_package.zip ssd_mobilenet_v1_coco_11_06_2017/frozen_inference_graph.pb object_detection_lambda.py
 ```
 
