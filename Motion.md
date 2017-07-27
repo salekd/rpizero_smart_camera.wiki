@@ -28,7 +28,7 @@ mkdir .motion
 cp /etc/motion/motion.conf .motion/
 ```
 
-and make the following changes:
+and make the following changes (the modified configuration file can be found in this repository):
 * Uncomment the mmalcam_name vc.ril.camera parameter.
 * Uncomment target_dir and change its associated value to ’/home/pi/motion’
 * Ensure that ffmpeg_output_movies is set to 'off'
