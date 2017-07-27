@@ -16,9 +16,11 @@ aws s3 sync s3://rpizero-smart-camera-archive/false_positive false_positive
 ### Amazon Rekognition
 
 ![](https://github.com/salekd/rpizero_smart_camera/blob/master/20170725072151-00.jpg)
+
 A human is identified with 99% probability in this picture.
 
 ![](https://github.com/salekd/rpizero_smart_camera/blob/master/20170725072126-00.jpg)
+
 However, the algorithm identifies me as a dog with 53% probability when turning back on the camera
 ([great dane](https://en.wikipedia.org/wiki/Great_Dane) to be more precise).
 
@@ -28,4 +30,5 @@ However, the algorithm identifies me as a dog with 53% probability when turning 
 ### TensorFlow Object Detection API
 
 ![](https://github.com/salekd/rpizero_smart_camera/blob/master/20170727182728-00.jpg)
+
 This is an example of how the detection with TensorFlow Object Detection API looks like.
