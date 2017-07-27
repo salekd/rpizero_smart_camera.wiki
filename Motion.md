@@ -35,8 +35,8 @@ and make the following changes:
 * Set stream_localhost to ‘off’
 * Set webcontrol_localhost to 'off’
 * Set quality to '100'
-* Set locate_motion_mode to ‘preview’
-* Set locate_motion_style to ‘box’
+* Set locate_motion_mode to ‘preview’ in case you want to identify where the motion is. This may confuse the object detection algorithm.
+* Set locate_motion_style to ‘box’ in case you want to identify where the motion is.
 * Set event_gap to '10'
 * Set output_pictures to 'center'
 * Set text_changes to 'on'
