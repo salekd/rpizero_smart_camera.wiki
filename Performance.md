@@ -31,5 +31,4 @@ However, the algorithm identifies me as a dog with 53% probability when walking 
 
 ![](https://github.com/salekd/rpizero_smart_camera/blob/master/20170727182728-00.jpg)
 
-This is an example of how the detection with TensorFlow Object Detection API looks like.
-A person is identified with 97% probability
+This is an example of how the detection with TensorFlow Object Detection API looks like. A person is identified with 97% probability.
