@@ -1,7 +1,7 @@
 # Smart security camera with Raspberry Pi Zero and AWS
 
 The instructions to install a security camera are given in the following steps:
-1. Install **Motion** and get it running automatically on Raspberry Pi (see [Motion](https://github.com/salekd/rpizero_smart_camera/wiki/Motion))
+1. Install **Motion** and get it running automatically on Raspberry Pi https://github.com/salekd/rpizero_smart_camera/wiki/Motion
 2. Configure a palette of AWS Services for the workflow described below. https://github.com/salekd/rpizero_smart_camera/wiki/AWS-Services
    * Store images in **Amazon S3**.
    * Trigger an **Amazon Lambda** function when a new image is uploaded, taking care of the following steps.
