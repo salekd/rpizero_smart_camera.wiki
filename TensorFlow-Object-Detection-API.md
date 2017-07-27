@@ -35,7 +35,13 @@ ssh -i ~/.ssh/my_first_EC2_key.pem ubuntu@ec2-52-208-84-63.eu-west-1.compute.ama
 
 At the end of this exercise, do not forget to terminate the instance. From Instances click on Actions -> Instance State -> Terminate.
 
-Clone this repository and **TensorFlow Models**.
+Alternatively, once can use Docker:
+
+```
+docker run -it ubuntu:16.04 /bin/bash
+```
+
+Start by cloning this repository and **TensorFlow Models**.
 
 ```
 sudo apt-get install git
