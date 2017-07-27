@@ -21,7 +21,7 @@ A human is identified with 99% probability in this picture.
 
 ![](https://github.com/salekd/rpizero_smart_camera/blob/master/20170725072126-00.jpg)
 
-However, the algorithm identifies me as a dog with 53% probability when turning back on the camera
+However, the algorithm identifies me as a dog with 53% probability when walking away from the camera
 ([great dane](https://en.wikipedia.org/wiki/Great_Dane) to be more precise).
 
 
