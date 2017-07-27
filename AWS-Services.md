@@ -53,7 +53,7 @@ My function is called rpizero-smart-camera-rekognition and it is defined in the 
    * Object key corresponds to a file that exists in the S3 bucket.
 * Make sure to define a trigger for the lambda function such that it gets called after a new image is uploaded into S3. Add new trigger with the following settings:
    * Trigger type: S3
-   * Bucket: rpizero-smart-camera-upload
+   * Bucket: `rpizero-smart-camera-upload`
    * Event Type: Object Created (All)
    * Suffix: jpg
 * 128MB memory and 10s timeout.
