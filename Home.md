@@ -10,7 +10,7 @@ The instructions to install a security camera are given in the following steps:
 3. Enable access to AWS from Raspberry pi. https://github.com/salekd/rpizero_smart_camera/wiki/AWS-on-Raspberry-Pi
 4. Alternatively, **TensorFlow Object Detection API** can be used in **Amazon Lambda**. https://github.com/salekd/rpizero_smart_camera/wiki/TensorFlow-Object-Detection-API
 
-Performance of both solutions is briefly discussed in https://github.com/salekd/rpizero_smart_camera/wiki/Performance
+The performance of both solutions is briefly discussed in https://github.com/salekd/rpizero_smart_camera/wiki/Performance
 
 The AWS Services are not free of charge. The costs of both alternatives (**Amazon Lambda** with **Amazon Rekognition** and **Amazon Lambda** with **TensorFlow Object Detection API**) are described in section https://github.com/salekd/rpizero_smart_camera/wiki/Costs
 
