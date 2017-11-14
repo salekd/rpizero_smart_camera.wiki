@@ -13,7 +13,7 @@ These instructions are a simplified version of the original work by Mark West: h
 Create S3 buckets called `rpizero-smart-camera-upload` and `rpizero-smart-camera-archive` in
 https://s3.console.aws.amazon.com/s3/home
 
-In the `rpizero-smart-camera-upload` bucket, create directories `human` and `false_positive`.
+In the `rpizero-smart-camera-archive` bucket, create directories `human` and `false_positive`.
 
 
 
