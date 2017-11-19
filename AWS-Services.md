@@ -15,7 +15,7 @@ https://s3.console.aws.amazon.com/s3/home
 
 In the `rpizero-smart-camera-archive` bucket, create directories `human` and `false_positive`.
 
-These directories can be synced with directories on your local machine using the following commands:
+These directories can be synced with directories on your local machine using the commands below. This will be useful later on when viewing or saving images from the security camera.
 
 ```
 aws s3 sync s3://rpizero-smart-camera-archive/human human
