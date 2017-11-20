@@ -18,7 +18,9 @@ sudo pip uninstall mock
 sudo pip install mock
 ```
 
-Since we cannot run TensorFlow on Raspberry Pi Zero W directly, let us use the TensorFlow Object Detection API in the cloud.
+As of July 2017, since we cannot run TensorFlow on Raspberry Pi Zero W directly, let us use the TensorFlow Object Detection API in the cloud.
+
+Note: Running TensorFlow on Raspberry Pi Zero W became possible and I am using it in my new version of the smart security camera project. Checkout the instructions here https://github.com/salekd/rpizero_smart_camera3/wiki/TensorFlow-Object-Detection-API
 
 
 
